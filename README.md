@@ -57,7 +57,7 @@ Todos os **21 treinamentos completos** (7 cenas × 3 modelos) e as respectivas a
 
 Faça o download das cenas do conjunto de dados **Mip-NeRF 360** (já calibradas via COLMAP):
 
-- **Link do Dataset:** `[INSIRA AQUI O LINK DO DATASET]`
+- **Link do Dataset:** `http://storage.googleapis.com/gresearch/refraw360/360_v2.zip`
 
 Extraia as pastas das cenas desejadas (`bicycle`, `garden`, `stump`, `bonsai`, `counter`, `kitchen`, `room`) no seu Google Drive ou diretamente no armazenamento da sessão do Google Colaboratory.
 
