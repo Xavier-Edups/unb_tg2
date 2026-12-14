@@ -1,0 +1,17 @@
+{
+  "mean_psnr": 32.23689790936905,
+  "mean_ssim": 0.9547495149277352,
+  "mean_lpips": 0.13342192285769694,
+  "mean_cc_psnr": 32.700343883569644,
+  "mean_cc_ssim": 0.9548638108614329,
+  "mean_cc_lpips": 0.13337102028969172,
+  "mean_inference_time_ms": 55.5115,
+  "std_inference_time_ms": 3.9537,
+  "fps": 18.01,
+  "num_test_views": 37,
+  "num_gaussians": 1559766,
+  "ckpt_size_mb": 1065.1,
+  "usdz_size_mb": 351.13,
+  "mode": "3dgrt",
+  "lpips_net": "vgg"
+}
